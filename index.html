@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anneler Günü</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+
+/* Kart */
+.card{
+    background:white;
+    padding:25px;
+    border-radius:25px;
+    text-align:center;
+    width:320px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:fade 1.5s ease;
+    z-index:10;
+}
+
+/* Foto */
+img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    margin-bottom:15px;
+}
+
+/* Başlık */
+h1{
+    color:#ff4b6e;
+    font-size:26px;
+}
+
+/* Yazı */
+p{
+    color:#444;
+    font-size:18px;
+    line-height:1.5;
+}
+
+/* Kalpler */
+.heart{
+    position:absolute;
+    color:white;
+    font-size:20px;
+    animation:float 6s linear infinite;
+}
+
+/* Animasyon */
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0);
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-10vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:scale(0.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="https://i.ibb.co/vxKNrSVv/Whats-App-mage-2026-05-10-at-12-53-07.jpg" alt="anne foto">
+
+    <h1>Anneler Günün Kutlu Olsun ❤️</h1>
+
+    <p>
+        Canım annem…<br><br>
+        iyiki varsın seni çok seviyorum ❤️<br>
+        Bana verdiğin her şey için sana minnetarım beni büyüttüğün için sana teşşekür ederim bana öğretmenlik yaptığın için teşekkür ederim canım annem... 🌸
+    </p>
+</div>
+
+<script>
+for(let i=0;i<25;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(3+Math.random()*3)+"s";
+    heart.style.fontSize=(15+Math.random()*25)+"px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
